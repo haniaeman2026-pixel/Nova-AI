@@ -11,7 +11,7 @@ A modern AI-powered text chatbot built with Python, Flask, and Groq API.
 
 <br/>
 
-<a href="https://nova-ai-seven-jet.vercel.app/">
+<a href="https://nova-ai-k5t3.vercel.app/">
 <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-OPEN_NOVA_AI-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
@@ -44,7 +44,7 @@ Built using Python and Flask, with Groq API integration, Nova AI demonstrates th
 
 ### Experience Nova AI
 
-<a href="https://nova-ai-seven-jet.vercel.app/">
+<a href="https://nova-ai-k5t3.vercel.app//">
 <img src="https://img.shields.io/badge/OPEN_LIVE_WEBSITE-Visit_Nova_AI-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
