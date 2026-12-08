@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova AI | Intelligent Chatbot</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">N</div>
+            <div>
+                <h2>Nova AI</h2>
+                <span>INTELLIGENCE PLATFORM</span>
+            </div>
+        </div>
+
+        <button class="new-chat-btn" id="newChatBtn">
+            <span>＋</span> New Conversation
+        </button>
+
+        <div class="sidebar-section">
+            <p class="section-label">WORKSPACE</p>
+            <div class="workspace-item active">
+                <span>◈</span> AI Assistant
+            </div>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">AI</div>
+                <div class="profile-info">
+                    <strong>Nova Assistant</strong>
+                    <span>Groq LLM Engine</span>
+                </div>
+                <span class="online-dot"></span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h3>AI Assistant</h3>
+                <span class="status">
+                    <span class="status-dot"></span>
+                    Online · Ready to assist
+                </span>
+            </div>
+
+            <button class="clear-btn" id="clearBtn">
+                Clear Chat
+            </button>
+        </header>
+
+        <!-- Chat Area -->
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome-screen" id="welcomeScreen">
+
+                <div class="welcome-icon">✦</div>
+
+                <h1>How can I help you today?</h1>
+
+                <p>
+                    Ask questions, explore ideas, solve problems
+                    and get intelligent answers.
+                </p>
+
+                <div class="suggestions">
+
+                    <button class="suggestion"
+                            data-prompt="Explain Artificial Intelligence in simple words.">
+                        <span>✧</span>
+                        <strong>Learn something</strong>
+                        <small>Explain a complex topic simply</small>
+                    </button>
+
+                    <button class="suggestion"
+                            data-prompt="Give me some creative project ideas using Python.">
+                        <span>⌘</span>
+                        <strong>Generate ideas</strong>
+                        <small>Explore creative possibilities</small>
+                    </button>
+
+                    <button class="suggestion"
+                            data-prompt="Help me write clean and professional Python code.">
+                        <span>⌁</span>
+                        <strong>Write code</strong>
+                        <small>Build and improve applications</small>
+                    </button>
+
+                    <button class="suggestion"
+                            data-prompt="Create a practical study plan for learning machine learning.">
+                        <span>◷</span>
+                        <strong>Study assistant</strong>
+                        <small>Organize your learning</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="messages" id="messages"></div>
+
+            <div class="typing-indicator hidden" id="typingIndicator">
+                <span></span>
+                <span></span>
+                <span></span>
+                <small>Nova is thinking...</small>
+            </div>
+
+        </section>
+
+        <!-- Input Area -->
+        <footer class="input-area">
+
+            <form id="chatForm" class="input-box">
+
+                <textarea
+                    id="messageInput"
+                    placeholder="Message Nova AI..."
+                    rows="1"
+                    maxlength="10000"
+                    required
+                ></textarea>
+
+                <div class="input-footer">
+                    <span>Powered by Groq LLM</span>
+
+                    <button type="submit" id="sendBtn">
+                        <span>↑</span>
+                    </button>
+                </div>
+
+            </form>
+
+            <p class="disclaimer">
+                AI can make mistakes. Verify important information.
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+
+</body>
+</html>
